@@ -1,0 +1,6 @@
+{
+  "name": "Skill Route Map",
+  "description": "An interactive, beginner-friendly roadmap visualization tool with AI Tutor chat, flowchart pathways, progress trackers, Career Twin AI, notifications, badges, streaks, and Future Skill Gap simulators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
